@@ -1,0 +1,312 @@
+{
+    "order": {
+        "customer": {
+            "element": "input",
+            "type": "text"
+        },
+        "description": {
+            "element": "input",
+            "type": "text"
+        },
+        "product": {
+            "element": "select",
+            "options": [
+                {
+                    "value": "foo"
+                },
+                {
+                    "value": "layer2"
+                },
+                {
+                    "value": "layer3"
+                },
+                {
+                    "value": "os_connectivity"
+                },
+                {
+                    "value": "osnetwork"
+                }
+            ]
+        },
+        "title": {
+            "element": "input",
+            "type": "text"
+        }
+    },
+    "products": [
+        {
+            "product_name": "foo",
+            "properties": {
+                "foobar": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "foo"
+                        },
+                        {
+                            "value": "bar"
+                        }
+                    ]
+                },
+                "name": {
+                    "element": "input",
+                    "type": "text"
+                }
+            }
+        },
+        {
+            "product_name": "layer2",
+            "properties": {
+                "name": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "openstack": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "LAB1"
+                        },
+                        {
+                            "value": "LAB2"
+                        },
+                        {
+                            "value": "PROD1"
+                        },
+                        {
+                            "value": "PROD21"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "product_name": "layer3",
+            "properties": {
+                "openstack": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "LAB1"
+                        },
+                        {
+                            "value": "LAB2"
+                        },
+                        {
+                            "value": "PROD1"
+                        },
+                        {
+                            "value": "PROD21"
+                        }
+                    ]
+                },
+                "service_name": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "service_rt": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "subnet": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "vpn_type": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "full_mesh"
+                        },
+                        {
+                            "value": "half_mesh"
+                        },
+                        {
+                            "value": "private_sip"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "product_name": "os_connectivity",
+            "properties": {
+                "enable_dhcp": {
+                    "element": "input",
+                    "type": "checkbox"
+                },
+                "environment": {
+                    "element": "select",
+                    "multiple": true,
+                    "options": [
+                        {
+                            "value": "LAB1"
+                        },
+                        {
+                            "value": "LAB2"
+                        },
+                        {
+                            "value": "PROD1"
+                        },
+                        {
+                            "value": "PROD21"
+                        }
+                    ]
+                },
+                "fabric": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "dcfabric"
+                        },
+                        {
+                            "value": "sriovfabric1"
+                        },
+                        {
+                            "value": "sriovfabric2"
+                        }
+                    ]
+                },
+                "network_size": {
+                    "element": "input",
+                    "type": "number",
+                    "max": 255,
+                    "min": 1
+                },
+                "network_type": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "app"
+                        },
+                        {
+                            "value": "pub"
+                        },
+                        {
+                            "value": "om"
+                        },
+                        {
+                            "value": "kaf"
+                        },
+                        {
+                            "value": "syl"
+                        },
+                        {
+                            "value": "dns"
+                        },
+                        {
+                            "value": "api"
+                        }
+                    ]
+                },
+                "project": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "public": {
+                    "element": "input",
+                    "type": "checkbox"
+                },
+                "sharing": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "internal"
+                        },
+                        {
+                            "value": "external"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "product_name": "osnetwork",
+            "properties": {
+                "action": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "create"
+                        },
+                        {
+                            "value": "delete"
+                        }
+                    ]
+                },
+                "fabric": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "dcfabric"
+                        },
+                        {
+                            "value": "sriovfabric1"
+                        },
+                        {
+                            "value": "sriovfabric2"
+                        }
+                    ]
+                },
+                "network_type": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "vlan"
+                        },
+                        {
+                            "value": "flat"
+                        }
+                    ]
+                },
+                "openstack": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "LAB1"
+                        },
+                        {
+                            "value": "LAB2"
+                        },
+                        {
+                            "value": "PROD1"
+                        },
+                        {
+                            "value": "PROD21"
+                        }
+                    ]
+                },
+                "project": {
+                    "element": "input",
+                    "type": "text"
+                },
+                "project_network_type": {
+                    "element": "select",
+                    "options": [
+                        {
+                            "value": "app"
+                        },
+                        {
+                            "value": "pub"
+                        },
+                        {
+                            "value": "om"
+                        },
+                        {
+                            "value": "kaf"
+                        },
+                        {
+                            "value": "syl"
+                        },
+                        {
+                            "value": "dns"
+                        },
+                        {
+                            "value": "api"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
